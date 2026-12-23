@@ -12,7 +12,7 @@
     "uptimeYear": "100.00%",
     "time": 356,
     "timeDay": 349,
-    "timeWeek": 332,
+    "timeWeek": 334,
     "timeMonth": 337,
     "timeYear": 346,
     "dailyMinutesDown": {}
@@ -30,7 +30,7 @@
     "uptimeYear": "100.00%",
     "time": 168,
     "timeDay": 164,
-    "timeWeek": 124,
+    "timeWeek": 119,
     "timeMonth": 129,
     "timeYear": 157,
     "dailyMinutesDown": {}
@@ -48,7 +48,7 @@
     "uptimeYear": "99.86%",
     "time": 498,
     "timeDay": 357,
-    "timeWeek": 479,
+    "timeWeek": 480,
     "timeMonth": 458,
     "timeYear": 487,
     "dailyMinutesDown": {
@@ -65,21 +65,22 @@
     "url": "https://netsody.io",
     "icon": "https://docs.netsody.io/img/favicon.ico",
     "slug": "homepage",
-    "status": "up",
+    "status": "down",
     "uptime": "99.96%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
-    "time": 615,
-    "timeDay": 683,
-    "timeWeek": 625,
-    "timeMonth": 667,
-    "timeYear": 602,
+    "time": 614,
+    "timeDay": 364,
+    "timeWeek": 555,
+    "timeMonth": 647,
+    "timeYear": 601,
     "dailyMinutesDown": {
       "2026-04-10": 45,
       "2026-04-20": 61,
-      "2026-04-30": 95
+      "2026-04-30": 95,
+      "2026-12-23": 0
     }
   },
   {
@@ -95,7 +96,7 @@
     "uptimeYear": "99.99%",
     "time": 462,
     "timeDay": 532,
-    "timeWeek": 456,
+    "timeWeek": 459,
     "timeMonth": 457,
     "timeYear": 455,
     "dailyMinutesDown": {
@@ -115,7 +116,7 @@
     "uptimeYear": "99.94%",
     "time": 1278,
     "timeDay": 1951,
-    "timeWeek": 1653,
+    "timeWeek": 1669,
     "timeMonth": 1656,
     "timeYear": 1376,
     "dailyMinutesDown": {
@@ -136,7 +137,7 @@
     "uptimeYear": "99.97%",
     "time": 461,
     "timeDay": 523,
-    "timeWeek": 468,
+    "timeWeek": 474,
     "timeMonth": 458,
     "timeYear": 461,
     "dailyMinutesDown": {
@@ -149,22 +150,23 @@
     "url": "https://my.netsody.io",
     "icon": "https://docs.netsody.io/img/favicon.ico",
     "slug": "dashboard",
-    "status": "up",
+    "status": "down",
     "uptime": "99.93%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.93%",
-    "time": 558,
-    "timeDay": 870,
-    "timeWeek": 650,
-    "timeMonth": 654,
-    "timeYear": 558,
+    "time": 557,
+    "timeDay": 484,
+    "timeWeek": 584,
+    "timeMonth": 636,
+    "timeYear": 557,
     "dailyMinutesDown": {
       "2026-01-06": 202,
       "2026-01-11": 18,
       "2026-04-20": 73,
-      "2026-04-28": 68
+      "2026-04-28": 68,
+      "2026-12-23": 0
     }
   }
 ]
